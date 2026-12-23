@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Veer Thakur – Official Telegram Channel</title>
+ 
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <!-- Google Fonts: Syne & Outfit -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&family=Syne:wght@700;800&family=Noto+Sans+Devanagari:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Outfit', 'sans-serif'],
+            display: ['Syne', 'Outfit', 'sans-serif'],
+            hindi: ['Noto Sans Devanagari', 'sans-serif']
+          },
+          colors: {
+            gold: {
+              300: '#ffe885',
+              400: '#f6cf46',
+              500: '#e5b82c',
+              600: '#c6951b',
+              700: '#996e10',
+            },
+            royal: {
+              950: '#060913',
+              900: '#0a1020',
+              850: '#0f172e',
+              800: '#14203d',
+              700: '#1c2d54'
+            }
+          },
+          animation: {
+            'shimmer': 'shimmer 2.4s infinite linear',
+            'pulse-glow': 'pulseGlow 2s infinite ease-in-out',
+            'float': 'float 3s ease-in-out infinite'
+          },
+          keyframes: {
+            shimmer: {
+              '0%': { backgroundPosition: '-200% 0' },
+              '100%': { backgroundPosition: '200% 0' }
+            },
+            pulseGlow: {
+              '0%, 100%': { boxShadow: '0 0 20px rgba(229, 184, 44, 0.35), 0 0 45px rgba(229, 184, 44, 0.15)' },
+              '50%': { boxShadow: '0 0 35px rgba(229, 184, 44, 0.6), 0 0 65px rgba(229, 184, 44, 0.3)' }
+            },
+            float: {
+              '0%, 100%': { transform: 'translateY(0)' },
+              '50%': { transform: 'translateY(-6px)' }
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    body {
+      background-color: #060913;
+      background-image: 
+        radial-gradient(circle at 50% 0%, rgba(229, 184, 44, 0.18) 0%, transparent 50%),
+        radial-gradient(circle at 10% 40%, rgba(28, 45, 84, 0.4) 0%, transparent 40%),
+        radial-gradient(circle at 90% 70%, rgba(198, 149, 27, 0.12) 0%, transparent 40%);
+      background-attachment: fixed;
+    }
+    .gold-gradient-text {
+      background: linear-gradient(135deg, #fff2a3 0%, #f6cf46 35%, #e5b82c 70%, #996e10 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .btn-shine {
+      background-size: 200% auto;
+      background-image: linear-gradient(110deg, #d39c1b 0%, #ffd966 25%, #fff2a3 45%, #ffd966 65%, #c6951b 100%);
+    }
+    .glass-card {
+      background: linear-gradient(180deg, rgba(15, 23, 46, 0.85) 0%, rgba(10, 16, 32, 0.95) 100%);
+      backdrop-filter: blur(16px);
+      border: 1px solid rgba(246, 207, 70, 0.22);
+    }
+    .inner-glass {
+      background: rgba(20, 32, 61, 0.45);
+      border: 1px solid rgba(246, 207, 70, 0.14);
+    }
+  </style>
+</head>
+
+<body class="text-slate-100 min-h-screen flex flex-col justify-between selection:bg-gold-500 selection:text-black">
+
+  <!-- Top Announcement Bar -->
+  <header class="w-full bg-gradient-to-r from-royal-950 via-royal-900 to-royal-950 border-b border-gold-500/25 py-2.5 px-4 text-center">
+    <div class="max-w-2xl mx-auto flex items-center justify-center gap-2 text-xs md:text-sm font-semibold tracking-wide text-gold-300">
+      <span class="relative flex h-2.5 w-2.5">
+        <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
+        <span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-emerald-500"></span>
+      </span>
+      <span>TODAY'S MATCH REPORT IS LIVE IN CHANNEL</span>
+      <span class="hidden sm:inline text-gold-400/50">•</span>
+      <span class="hidden sm:inline text-slate-300 font-normal">Join Free Now</span>
+    </div>
+  </header>
+
+  <!-- Main Container -->
+  <main class="w-full max-w-xl mx-auto px-4 py-8 md:py-10 flex-grow">
+    
+    <!-- Central Profile Card -->
+    <section class="glass-card rounded-3xl p-6 md:p-8 shadow-2xl relative overflow-hidden text-center mb-6">
+      
+      <!-- Subtle Ambient Glow in background -->
+      <div class="absolute -top-24 left-1/2 -translate-x-1/2 w-72 h-72 bg-gold-500/15 rounded-full blur-3xl pointer-events-none"></div>
+
+      <!-- Crown / Badge Tag -->
+      <div class="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-gold-500/15 border border-gold-400/40 text-gold-300 text-xs font-bold tracking-wider uppercase mb-5">
+        <span>👑</span>
+        <span>2016 से टिपिंग की दुनिया का बेताज बादशाह</span>
+      </div>
+
+      <!-- Avatar with Multi-layer Metallic Gold Rings -->
+      <div class="relative w-36 h-36 md:w-40 md:h-40 mx-auto mb-5 animate-float">
+        <div class="absolute inset-0 rounded-full bg-gradient-to-tr from-gold-600 via-gold-300 to-amber-500 animate-pulse-glow"></div>
+        <img 
+          src="logo.jpg" 
+          alt="Veer Thakur Logo" 
+          class="relative w-full h-full rounded-full object-cover p-1.5 bg-royal-950 border-2 border-gold-400/80 shadow-2xl"
+        />
+        <!-- Official Verified Crest Badge -->
+        <div class="absolute bottom-1 right-2 w-8 h-8 rounded-full bg-gradient-to-tr from-amber-600 to-gold-400 border-2 border-royal-950 flex items-center justify-center shadow-lg" title="Official Channel">
+          <svg class="w-4 h-4 text-royal-950 fill-current font-black" viewBox="0 0 20 20">
+            <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+          </svg>
+        </div>
+      </div>
+
+      <!-- Channel Titles -->
+      <h1 class="text-xl md:text-xl font-black tracking-wider uppercase font-display gold-gradient-text drop-shadow-md">
+        Veer Thakur
+      </h1>
+      
+      <p class="text-sm md:text-base font-bold text-slate-300 mt-2 tracking-wide uppercase">
+        Cricket Pred!ction &amp; Match Analysis
+      </p>
+
+      <!-- Subscriptions & Status Bar -->
+      <div class="mt-4 flex flex-wrap justify-center items-center gap-2.5 text-xs font-bold">
+        <span class="px-3 py-1.5 rounded-xl inner-glass text-gold-300 flex items-center gap-1.5">
+          <span>👥</span> 40k+ Subscribers
+        </span>
+        <span class="px-3 py-1.5 rounded-xl bg-emerald-500/15 border border-emerald-400/30 text-emerald-300 flex items-center gap-1.5">
+          <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+          100% Free VIP Access
+        </span>
+        <span class="px-3 py-1.5 rounded-xl inner-glass text-slate-300 flex items-center gap-1.5">
+          <span>⚡</span> 10+ Years Trusted
+        </span>
+      </div>
+
+      <!-- Main High-Converting CTA Button -->
+      <div class="mt-7">
+        <a 
+          href="https://telegram.me/+KEM0_PzZWBBjNmM1" 
+          target="_blank" 
+          rel="noopener noreferrer"
+          class="group relative inline-flex items-center justify-center w-full py-4 px-6 rounded-2xl font-black text-royal-950 uppercase tracking-wider text-base md:text-lg btn-shine animate-shimmer shadow-[0_10px_30px_rgba(229,184,44,0.4)] hover:shadow-[0_15px_40px_rgba(229,184,44,0.6)] transform hover:-translate-y-0.5 active:translate-y-0 transition duration-200"
+        >
+          <!-- Telegram Icon -->
+          <svg class="w-6 h-6 mr-3 fill-current" viewBox="0 0 24 24">
+            <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm4.64 6.8c-.15 1.58-.8 5.42-1.13 7.19-.14.75-.42 1-.68 1.03-.58.05-1.02-.38-1.58-.75-.88-.58-1.38-.94-2.23-1.5-.99-.65-.35-1.01.22-1.59.15-.15 2.71-2.48 2.76-2.69a.2.2 0 00-.05-.18c-.06-.05-.14-.03-.21-.02-.09.02-1.49.95-4.22 2.79-.4.27-.76.41-1.08.4-.36-.01-1.04-.2-1.55-.37-.63-.2-1.12-.31-1.08-.66.02-.18.27-.36.74-.55 2.92-1.27 4.86-2.11 5.83-2.51 2.78-1.16 3.35-1.36 3.73-1.36.08 0 .27.02.39.12.1.08.13.19.14.27-.01.06.01.24 0 .38z"/>
+          </svg>
+          <span>JOIN TELEGRAM CHANNEL</span>
+          <span class="ml-2 transform group-hover:translate-x-1.5 transition-transform">➔</span>
+        </a>
+
+        <p class="text-[11px] text-gold-400/80 font-medium mt-2.5">
+          🔒 Direct Join Link • No Login Required • 100% Free
+        </p>
+      </div>
+
+    </section>
+
+    <!-- Why Choose Veer Thakur (4 Grid Cards) -->
+    <section class="glass-card rounded-3xl p-6 md:p-7 shadow-xl mb-6">
+      <div class="flex items-center justify-between mb-5 pb-3 border-b border-gold-500/20">
+        <h2 class="text-base md:text-lg font-extrabold uppercase tracking-wide text-gold-300 flex items-center gap-2">
+          <span>✨</span> हमारे चैनल पर क्या मिलेगा?
+        </h2>
+        <span class="text-xs font-semibold px-2.5 py-1 rounded-md bg-gold-500/20 text-gold-300">
+          VIP Free
+        </span>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+        
+        <!-- Card 1 -->
+        <div class="inner-glass rounded-2xl p-4 flex items-start gap-3.5 hover:border-gold-500/40 transition">
+          <div class="w-11 h-11 rounded-xl bg-gradient-to-br from-gold-400 to-amber-600 flex items-center justify-center text-xl shrink-0 text-royal-950 font-bold shadow-md">
+            🎯
+          </div>
+          <div>
+            <h3 class="font-extrabold text-sm text-white">Toss &amp; Match Winner</h3>
+            <p class="text-xs text-slate-300 mt-0.5 leading-relaxed">Sure-shot toss Pred!ctions aur non-cutting match winner updates.</p>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="inner-glass rounded-2xl p-4 flex items-start gap-3.5 hover:border-gold-500/40 transition">
+          <div class="w-11 h-11 rounded-xl bg-gradient-to-br from-amber-500 to-gold-600 flex items-center justify-center text-xl shrink-0 text-royal-950 font-bold shadow-md">
+            📊
+          </div>
+          <div>
+            <h3 class="font-extrabold text-sm text-white">Session &amp; Lambi Report</h3>
+            <p class="text-xs text-slate-300 mt-0.5 leading-relaxed">6 Over, 10 Over, 20 Over exact session entry with accurate rates.</p>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="inner-glass rounded-2xl p-4 flex items-start gap-3.5 hover:border-gold-500/40 transition">
+          <div class="w-11 h-11 rounded-xl bg-gradient-to-br from-yellow-400 to-amber-600 flex items-center justify-center text-xl shrink-0 text-royal-950 font-bold shadow-md">
+            👑
+          </div>
+          <div>
+            <h3 class="font-extrabold text-sm text-white">Jackpot Match Calls</h3>
+            <p class="text-xs text-slate-300 mt-0.5 leading-relaxed">Ghodha matches aur bumper profit jackpot entry on live matches.</p>
+          </div>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="inner-glass rounded-2xl p-4 flex items-start gap-3.5 hover:border-gold-500/40 transition">
+          <div class="w-11 h-11 rounded-xl bg-gradient-to-br from-gold-300 to-yellow-600 flex items-center justify-center text-xl shrink-0 text-royal-950 font-bold shadow-md">
+            ⚡
+          </div>
+          <div>
+            <h3 class="font-extrabold text-sm text-white">Ball-by-Ball Live Updates</h3>
+            <p class="text-xs text-slate-300 mt-0.5 leading-relaxed">Pitch report, ground history, team news aur fast live alerts.</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Leagues Covered Badge Strip -->
+    <section class="inner-glass rounded-2xl p-4 text-center mb-6 border border-gold-500/20">
+      <p class="text-xs font-bold text-gold-300 uppercase tracking-widest mb-2.5">
+        🏏 All Major Tournaments Covered
+      </p>
+      <div class="flex flex-wrap justify-center gap-2 text-xs text-slate-300 font-semibold">
+        <span class="px-3 py-1 rounded-lg bg-royal-900 border border-slate-700">IPL 2026</span>
+        <span class="px-3 py-1 rounded-lg bg-royal-900 border border-slate-700">T20 World Cup</span>
+        <span class="px-3 py-1 rounded-lg bg-royal-900 border border-slate-700">BBL</span>
+        <span class="px-3 py-1 rounded-lg bg-royal-900 border border-slate-700">PSL</span>
+        <span class="px-3 py-1 rounded-lg bg-royal-900 border border-slate-700">CPL</span>
+        <span class="px-3 py-1 rounded-lg bg-royal-900 border border-slate-700">International T20/ODI/Test</span>
+      </div>
+    </section>
+
+    <!-- Secondary Fast Join Action -->
+    <div class="text-center">
+      <a 
+        href="https://telegram.me/+KEM0_PzZWBBjNmM1" 
+        target="_blank" 
+        rel="noopener noreferrer"
+        class="inline-flex items-center justify-center gap-2 text-sm font-extrabold text-gold-400 hover:text-gold-300 underline underline-offset-4 transition"
+      >
+        <span>👉 Click here to open in Telegram app directly</span>
+      </a>
+    </div>
+
+  </main>
+
+  <!-- Sticky Bottom Bar for Mobile Conversion -->
+  <div class="sticky bottom-0 z-50 w-full p-3 bg-royal-950/95 backdrop-blur-md border-t border-gold-500/30 sm:hidden">
+    <a 
+      href="https://telegram.me/+KEM0_PzZWBBjNmM1" 
+      target="_blank" 
+      rel="noopener noreferrer"
+      class="flex items-center justify-center gap-2 w-full py-3.5 rounded-xl font-extrabold text-royal-950 bg-gradient-to-r from-gold-400 via-amber-300 to-gold-500 shadow-lg text-sm tracking-wide"
+    >
+      <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24">
+        <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm4.64 6.8c-.15 1.58-.8 5.42-1.13 7.19-.14.75-.42 1-.68 1.03-.58.05-1.02-.38-1.58-.75-.88-.58-1.38-.94-2.23-1.5-.99-.65-.35-1.01.22-1.59.15-.15 2.71-2.48 2.76-2.69a.2.2 0 00-.05-.18c-.06-.05-.14-.03-.21-.02-.09.02-1.49.95-4.22 2.79-.4.27-.76.41-1.08.4-.36-.01-1.04-.2-1.55-.37-.63-.2-1.12-.31-1.08-.66.02-.18.27-.36.74-.55 2.92-1.27 4.86-2.11 5.83-2.51 2.78-1.16 3.35-1.36 3.73-1.36.08 0 .27.02.39.12.1.08.13.19.14.27-.01.06.01.24 0 .38z"/>
+      </svg>
+      <span>JOIN TELEGRAM FREE</span>
+    </a>
+  </div>
+
+  <!-- Footer Disclaimer -->
+  <footer class="w-full border-t border-white/10 bg-royal-950/80 py-6 px-4 text-center text-xs text-slate-400 mt-6">
+    <div class="max-w-xl mx-auto space-y-2">
+      <p class="font-bold text-gold-400/90 tracking-wide">
+        ⚠️ Educational &amp; Cricket Analysis Purpose Only
+      </p>
+      <p class="text-[11px] text-slate-500 leading-relaxed">
+        This platform provides cricket statistics, match previews and data analysis for cricket enthusiasts. We strictly do not encourage or promote illegal betting or gambling. Users must follow local laws.
+      </p>
+      <p class="text-[11px] text-slate-600 pt-2 border-t border-white/5">
+        © 2026 Veer Thakur • All Rights Reserved
+      </p>
+    </div>
+  </footer>
+
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"62688bae98704a59b9cbcd0adef70fc7","r":1,"spa":2}' crossorigin="anonymous"></script>
+</body>
+
+</html>
